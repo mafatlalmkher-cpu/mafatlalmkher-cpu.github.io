@@ -1,8 +1,10 @@
 {
-  "_note": "Written by the nightly job from OpenAlex. Do not edit by hand.",
-  "generated": null,
-  "source": "https://openalex.org",
-  "cited_by_count": null,
-  "works_count": null,
-  "summary_stats": { "h_index": null }
+ "_note": "Written by the nightly job from OpenAlex. Do not edit by hand.",
+ "cited_by_count": 948,
+ "generated": "2026-12-15",
+ "source": "https://openalex.org",
+ "summary_stats": {
+  "h_index": 17
+ },
+ "works_count": 42
 }
