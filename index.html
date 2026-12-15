@@ -166,6 +166,20 @@ th{font-weight:600;font-size:15px;color:var(--soft)}
 td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .toc{display:flex;gap:6px 18px;flex-wrap:wrap}
 .toc a{font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+.seq{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 26px;margin:22px 0 8px}
+.seq>div{border-top:2px solid var(--line);padding-top:10px}
+.seq>div:first-child{border-top-color:var(--link)}
+.seq b{display:block;font:600 15px/1.35 Inter,sans-serif;color:var(--head);margin-bottom:5px}
+.seq span{display:block;font-size:14px;line-height:1.5;color:var(--soft)}
+@media(max-width:1040px){.seq{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.seq{grid-template-columns:minmax(0,1fr)}}
+.band[id]{scroll-margin-top:76px}
+@media(max-width:620px){.band[id],.rph{scroll-margin-top:116px}}
+.figzoom{cursor:zoom-in}
+#lb{position:fixed;inset:0;z-index:50;display:none;overflow:auto;padding:16px;background:#0b2e6ff2}
+#lb.on{display:block}
+#lb img{display:block;margin:0 auto;width:1500px;max-width:none;background:#fff;border-radius:8px}
+#lbx{position:fixed;top:14px;right:14px;z-index:51;min-height:44px;padding:12px 20px;cursor:pointer;font:600 15px/1 Inter,sans-serif;color:var(--head);background:#fff;border:1px solid var(--line);border-radius:999px}
 .note{font-size:14px;color:var(--soft);margin-top:14px}
 footer{border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
 [hidden]{display:none!important}
@@ -195,6 +209,7 @@ footer{border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
 .offer{margin-top:22px;background:var(--tint);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
 .offer ul{margin:10px 0 0;padding-left:20px}
 .offer li{margin-bottom:8px;max-width:88ch}
+.goalfigs>div{margin-bottom:34px}.goalfigs>div:last-child{margin-bottom:0}.goalfigs h3{margin-bottom:0}.goalfigs figure{margin:12px 0 14px}
 figure img{width:100%;max-width:980px;height:auto;display:block} .photo{margin:20px 0 0}.photo img{max-width:760px;border-radius:10px}.photo.sq img{max-width:420px}.photo.tall img{max-width:360px}
 @media(prefers-reduced-motion:no-preference){
 html{scroll-behavior:smooth}
@@ -211,7 +226,7 @@ html{scroll-behavior:smooth}
 
 @media print{
  @page{margin:14mm}
- nav,.onepage{display:none!important}
+ nav,.onepage,#lb{display:none!important}
  section.view[hidden]{display:block!important}
  body{font-size:10.5pt;line-height:1.45;color:#000}
  .band,.tint,.tint2{background:none!important}
@@ -352,6 +367,10 @@ var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isInters
 <div class="kicker">Research</div>
 <h1 style="margin-bottom:14px">From lab to field</h1>
 <p class="lead">My work asks why one plant cell rebuilds a whole plant while the next does not, and uses that regenerative competence to multiply perennial crops quickly, clean them of graft-transmissible viruses, keep them true to type and rescue threatened woody species.</p>
+<div class="toc">
+<a href="#current">Current research</a><a href="#future">Research goals</a><a href="#program">Questions and approach</a><a href="#funding-short">Funding</a>
+</div>
+<p class="muted" style="font-size:14px;margin-top:10px">Any figure on this page opens full size when you tap or click it.</p>
 </div></div>
 
 <div class="band tint" id="current"><div class="wrap">
@@ -370,14 +389,17 @@ var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isInters
 <div class="band" id="future"><div class="wrap">
 <h2>Research goals</h2>
 <p class="lead">My next step is a laboratory on regenerative competence and cell-fate reprogramming in woody plants: what keeps a somatic cell totipotent, why one cell rebuilds a whole plant through somatic embryogenesis while the next forms only callus, and what that sets as the limit on propagation, sanitation and conservation.</p>
-<p>The practical end of it is planting material that is clean, true to type and available for genotypes that do not respond in culture today, with diagnostics good enough to prove it. Regeneration, diagnostics, sanitation and protection work as one sequence (Figures 2 to 4), and competence sets the limit on the rest, because a genotype that forms neither embryos nor shoots in culture cannot be sanitized, multiplied or conserved by these routes. The work runs in grapevine and in threatened cypresses (<i>Cupressus</i>) and hawthorns, which I propagate under three KKL-JNF projects on their conservation and somatic embryogenesis.</p>
-<div class="figrow stack">
-<figure><img src="figures/fig2.webp" alt="Three propagation routes. Clonal route in vitro for cultivars, rootstocks and elite lines kept true to type (grapevine, fruit trees, ornamentals, herbs): shoots or embryos, rooting, SSR check, plants with matching SSR profiles at the loci tested. Vegetative route by cuttings, layering and grafting, also true to type: mother plant, cuttings or layers, rooting or grafting on a rootstock, true-to-type plants. Seed route for threatened trees such as cypresses and hawthorns, keeping their genetic diversity: collect widely, dormancy release, seedlings, diverse seedlings" width="2400" height="1346" loading="lazy" decoding="async"><figcaption>Figure 2. Choosing the propagation route by purpose: clones produced <i>in vitro</i> or by cuttings, layering and grafting where a cultivar must stay true to type, seed from many mother trees where threatened species need their genetic diversity, with mother plants tested first because cuttings, layers and grafts carry any virus they hold. Created with BioRender.com.</figcaption></figure><figure><img src="figures/fig3.webp" alt="Five-step workflow to find and remove viruses: discover viruses by high-throughput sequencing of plant collections with partners; index with RT-qPCR primers checked and redesigned against NGS variants, with a note that sequence variants can make primers miss a virus and give a false negative; map an accession-by-virus matrix showing which plants need cleaning; clean by shoot-tip culture in vitro with thermo-, chemo-, electro- or cryotherapy; certify by testing for the viruses and viroids each national scheme lists" width="2400" height="1202" loading="lazy" decoding="async"><figcaption>Figure 3. Finding and removing viruses: detection by sequencing and RT-qPCR, elimination by shoot-tip culture, which the field also combines with thermotherapy, chemotherapy, electrotherapy or cryotherapy, and retesting of mother plants against the list each country's certification scheme sets, since no method guarantees complete freedom from viruses and viroids. Created with BioRender.com.</figcaption></figure><figure><img src="figures/fig4.webp" alt="Three ways to improve and protect plant material. New lines by polyploidy, with chromosome doubling in vitro and flow cytometry keeping only stable 4x lines, and by marker-assisted selection, where PCR-based markers select seedlings carrying target traits early. Stress phenotyping: scoring responses to biotic stress (fungal lesions, insects, bacteria) and abiotic stress (drought, heat, salt) across germplasm collections and selecting tolerant propagation material. Biological protection: biocontrol, bioprotection, plant growth-promoting rhizobacteria (PGPR) and natural modes of protection, tested as part of integrated management. Together these lead to clean, fit-for-purpose planting material" width="2400" height="1289" loading="lazy" decoding="async"><figcaption>Figure 4. New lines through polyploidy and marker-assisted selection, phenotyping for biotic and abiotic stress across germplasm collections, and biological protection through biocontrol, bioprotection, plant growth-promoting rhizobacteria (PGPR) and natural modes of protection. Created with BioRender.com.</figcaption></figure>
-<div class="num">
-<div><h3>Regenerative competence and cell fate in culture (Figure 2)</h3><p>The first question is why one explant forms a somatic embryo while its sister, cut from the same shoot on the same day, forms only callus. Competence is read at the embryonic master regulators, where histone acetylation is reversible and Polycomb H3K27me3 accumulates as a tissue ages, so the question is whether the closed state can be detected before culture and reset once detected. The answer sets which of the routes in Figure 2 a given genotype can take: somatic embryogenesis and axillary shoot culture <i>in vitro</i>, cuttings, layering and grafting from a tested mother plant, or seed collected across many mother trees where a threatened species needs its diversity kept. The same reasoning carries into rooting and seed dormancy, where a cell that has to change fate is again the limiting step.</p></div>
-<div><h3>Rapid diagnostics and clean-stock certification (Figure 3)</h3><p>Pair high-throughput sequencing, to find which viruses are present in a collection, with targeted RT-qPCR panels for routine indexing. Virus isolates vary in sequence, so an assay published for one isolate can miss the variants in a local collection and return a negative on an infected plant; NGS data are used to check primer sites and design new primers where needed. A negative result also depends on the date, the tissue and the pool the sample came from, which makes the sampling design and the retest schedule part of the assay rather than an administrative detail.</p></div>
-<div><h3>New lines, stress phenotyping and biological protection (Figure 4)</h3><p>Score responses to biotic stress, such as fungal disease and insect damage, and to abiotic stress, such as drought, heat and salt, across germplasm collections, and test biocontrol agents, bioprotection, plant growth-promoting rhizobacteria (PGPR) and natural modes of protection as part of integrated management. Produce new lines where the trait justifies it: chromosome doubling <i>in vitro</i> in fruit, ornamental and commercially important herb species, where only cells dividing during exposure double and the three shoot-tip layers respond separately, so stable polyploids come mainly from single-cell regenerants and are confirmed by flow cytometry; and marker-assisted selection to pick seedlings carrying target traits before they are grown on.</p></div>
+<div class="seq">
+<div><b>1. Regeneration</b><span>Which cells rebuild a whole plant, and what closes that door as a tissue ages. Competence sets the limit on everything after it.</span></div>
+<div><b>2. Diagnostics</b><span>Finding which viruses a collection carries, and testing for them so that a negative result can be trusted.</span></div>
+<div><b>3. Sanitation</b><span>Removing them through culture, then proving the plant is still clean after hardening and planting.</span></div>
+<div><b>4. Protection</b><span>Keeping a clean plant healthy in the field, biologically wherever that works.</span></div>
 </div>
+<p>The practical end of it is planting material that is clean, true to type and available for genotypes that do not respond in culture today, with diagnostics good enough to prove it. A genotype that forms neither embryos nor shoots in culture cannot be sanitized, multiplied or conserved by these routes, which is why competence comes first. The work runs in grapevine and in threatened cypresses (<i>Cupressus</i>) and hawthorns, which I propagate under three KKL-JNF projects on their conservation and somatic embryogenesis.</p>
+<div class="num goalfigs">
+<div><h3>Regenerative competence and cell fate in culture</h3><figure><img src="figures/fig2.webp" alt="Three propagation routes. Clonal route in vitro for cultivars, rootstocks and elite lines kept true to type (grapevine, fruit trees, ornamentals, herbs): shoots or embryos, rooting, SSR check, plants with matching SSR profiles at the loci tested. Vegetative route by cuttings, layering and grafting, also true to type: mother plant, cuttings or layers, rooting or grafting on a rootstock, true-to-type plants. Seed route for threatened trees such as cypresses and hawthorns, keeping their genetic diversity: collect widely, dormancy release, seedlings, diverse seedlings" width="2400" height="1346" loading="lazy" decoding="async"><figcaption>Figure 2. Choosing the propagation route by purpose: clones produced <i>in vitro</i> or by cuttings, layering and grafting where a cultivar must stay true to type, seed from many mother trees where threatened species need their genetic diversity, with mother plants tested first because cuttings, layers and grafts carry any virus they hold. Created with BioRender.com.</figcaption></figure><p>The first question is why one explant forms a somatic embryo while its sister, cut from the same shoot on the same day, forms only callus. Competence is read at the embryonic master regulators, where histone acetylation is reversible and Polycomb H3K27me3 accumulates as a tissue ages, so the question is whether the closed state can be detected before culture and reset once detected. The answer sets which of the routes in Figure 2 a given genotype can take: somatic embryogenesis and axillary shoot culture <i>in vitro</i>, cuttings, layering and grafting from a tested mother plant, or seed collected across many mother trees where a threatened species needs its diversity kept. The same reasoning carries into rooting and seed dormancy, where a cell that has to change fate is again the limiting step.</p></div>
+<div><h3>Rapid diagnostics and clean-stock certification</h3><figure><img src="figures/fig3.webp" alt="Five-step workflow to find and remove viruses: discover viruses by high-throughput sequencing of plant collections; index with RT-qPCR primers checked and redesigned against NGS variants, with a note that sequence variants can make primers miss a virus and give a false negative; map an accession-by-virus matrix showing which plants need cleaning; clean by shoot-tip culture in vitro, which the field also combines with thermotherapy, chemotherapy, electrotherapy or cryotherapy; certify by testing for the viruses and viroids each national scheme lists" width="2400" height="1202" loading="lazy" decoding="async"><figcaption>Figure 3. Finding and removing viruses: detection by sequencing and RT-qPCR, elimination by shoot-tip culture, which the field also combines with thermotherapy, chemotherapy, electrotherapy or cryotherapy, and retesting of mother plants against the list each country's certification scheme sets, since no method guarantees complete freedom from viruses and viroids. Created with BioRender.com.</figcaption></figure><p>Pair high-throughput sequencing, to find which viruses are present in a collection, with targeted RT-qPCR panels for routine indexing. Virus isolates vary in sequence, so an assay published for one isolate can miss the variants in a local collection and return a negative on an infected plant; NGS data are used to check primer sites and design new primers where needed. A negative result also depends on the date, the tissue and the pool the sample came from, which makes the sampling design and the retest schedule part of the assay rather than an administrative detail.</p></div>
+<div><h3>New lines, stress phenotyping and biological protection</h3><figure><img src="figures/fig4.webp" alt="Three ways to improve and protect plant material. New lines by polyploidy, with chromosome doubling in vitro and flow cytometry keeping only stable 4x lines, and by marker-assisted selection, where PCR-based markers select seedlings carrying target traits early. Stress phenotyping: scoring responses to biotic stress (fungal lesions, insects, bacteria) and abiotic stress (drought, heat, salt) across germplasm collections and selecting tolerant propagation material. Biological protection: biocontrol, bioprotection, plant growth-promoting rhizobacteria (PGPR) and natural modes of protection, tested as part of integrated management. Together these lead to clean, fit-for-purpose planting material" width="2400" height="1289" loading="lazy" decoding="async"><figcaption>Figure 4. New lines through polyploidy and marker-assisted selection, phenotyping for biotic and abiotic stress across germplasm collections, and biological protection through biocontrol, bioprotection, plant growth-promoting rhizobacteria (PGPR) and natural modes of protection. Created with BioRender.com.</figcaption></figure><p>Score responses to biotic stress, such as fungal disease and insect damage, and to abiotic stress, such as drought, heat and salt, across germplasm collections, and test biocontrol agents, bioprotection, plant growth-promoting rhizobacteria (PGPR) and natural modes of protection as part of integrated management. Produce new lines where the trait justifies it: chromosome doubling <i>in vitro</i> in fruit, ornamental and commercially important herb species, where only cells dividing during exposure double and the three shoot-tip layers respond separately, so stable polyploids come mainly from single-cell regenerants and are confirmed by flow cytometry; and marker-assisted selection to pick seedlings carrying target traits before they are grown on.</p></div>
 </div>
 <p>The questions and hypotheses behind these three goals follow.</p>
 </div></div>
@@ -440,7 +462,7 @@ var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isInters
 <h1 style="margin-bottom:14px">Publications</h1>
 <p>45 published works: 24 research articles, 20 reviews and one book chapter. An asterisk after my name marks corresponding or co-corresponding authorship. Citation figures are under <a href="#record">Scholarly record</a>.</p>
 <h3 style="margin-top:24px">Research software</h3>
-<p>Two open tools written with Elyashiv Drori and archived on Zenodo under the MIT license. <a href="https://doi.org/10.5281/zenodo.23940086">QueryBee</a> turns a topic into the search string each database needs: I review the concept blocks and their synonyms, and the tool assembles and records the Boolean query for PubMed, Scopus and Web of Science. It was written for searches that have to be reported, where the strategy belongs in the methods and the same query has to run in several databases. Its documentation states plainly that its automated checks do not replace expert review of a search strategy. Version 1.4.0, November 2026. The <a href="https://doi.org/10.5281/zenodo.20773499">Research Toolkit</a>, archived in June 2026, collects the small jobs of a research day in one place. Both are single files that run in a browser, with no account, key or server.</p>
+<p>Two open tools written with Elyashiv Drori and archived on Zenodo under the MIT license. <a href="https://mafatlalmkher-cpu.github.io/querybee/">QueryBee</a> turns a topic into the search string each database needs: I review the concept blocks and their synonyms, and the tool assembles and records the Boolean query for PubMed, Scopus and Web of Science. It was written for searches that have to be reported, where the strategy belongs in the methods and the same query has to run in several databases. Its documentation states plainly that its automated checks do not replace expert review of a search strategy. Version 1.4.0, November 2026, <a href="https://doi.org/10.5281/zenodo.23940086">archived on Zenodo</a>. The <a href="https://mafatlalmkher-cpu.github.io/research-toolkit/">Research Toolkit</a>, <a href="https://doi.org/10.5281/zenodo.20773499">archived in June 2026</a>, collects the small jobs of a research day in one place. Both open from their names above and run in the browser itself, with no account, key or server.</p>
 <div id="newbox" hidden><h3 style="margin-top:22px">Newly indexed</h3>
 <p class="note" style="margin-top:4px">Added automatically from my ORCID record through OpenAlex. Works already listed below are left out, matched by DOI and by title.</p>
 <ol class="pubs sel" id="newpubs"></ol></div>
@@ -710,6 +732,24 @@ window.addEventListener('afterprint',()=>{
   document.querySelectorAll('details[data-wasclosed]').forEach(d=>{d.open=false;delete d.dataset.wasclosed});
 });
 }
+</script>
+<div id="lb"><button id="lbx" type="button">Close</button><img alt=""></div>
+<script>
+(function(){
+  var lb=document.getElementById('lb'),im=lb.querySelector('img'),x=document.getElementById('lbx');
+  if(!lb||!im||!x)return;
+  function close(){lb.classList.remove('on');im.removeAttribute('src');document.body.style.overflow=''}
+  document.querySelectorAll('figure img').forEach(function(g){
+    g.classList.add('figzoom');
+    g.addEventListener('click',function(){
+      im.src=g.currentSrc||g.src;im.alt=g.alt;lb.classList.add('on');
+      document.body.style.overflow='hidden';x.focus();
+    });
+  });
+  x.addEventListener('click',close);
+  lb.addEventListener('click',function(e){if(e.target===lb||e.target===im)close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+})();
 </script>
 </body>
 </html>
