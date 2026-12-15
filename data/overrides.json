@@ -1,0 +1,14 @@
+{
+  "_note": "Papers to add by hand, and records to keep off the page. Both lists may be empty.",
+  "_add_example": {
+    "title": "Title of the paper, without a full stop",
+    "authors": "First Author, Mafatlal M. Kher, Last Author",
+    "year": 2027,
+    "journal": "Plant Disease",
+    "doi": "10.1234/example",
+    "type": "article"
+  },
+  "_hide_example": ["10.1234/not-my-paper", { "title": "A paper by my namesake" }],
+  "add": [],
+  "hide": []
+}
