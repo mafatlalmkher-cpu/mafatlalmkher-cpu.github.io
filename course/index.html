@@ -297,6 +297,7 @@ figure.anim figcaption b{color:var(--ink)}
 .casebox h4:first-child{margin-top:0}
 .doil{color:var(--head);text-decoration:none;border-bottom:1px solid rgba(27,79,121,.35)}
 .doil:hover{border-bottom-color:var(--head)}
+.by{font-size:15.5px;font-weight:600;color:var(--head);margin:-4px 0 12px}.byd{font-weight:500;color:var(--soft)}
 </style>
 </head>
 <body>
@@ -306,6 +307,7 @@ figure.anim figcaption b{color:var(--ink)}
   <div>
    <p class="kick" id="hkick">IN DEVELOPMENT</p>
    <h1 id="htitle">Loading</h1>
+   <p class="by" id="hby"></p>
    <p class="lead" id="hlead"></p>
    <div class="stats">
     <div class="stat"><b id="cpct">0%</b><span>course progress</span></div>
@@ -546,6 +548,9 @@ function paintStatic(){
   set('hkick','IN DEVELOPMENT &middot; '+COURSE.code+' &middot; '+COURSE.level.toUpperCase()+' &middot; '+COURSE.credits.toUpperCase());
   set('htitle',COURSE.title);
   set('hlead',COURSE.lead||'');
+  set('hby',(COURSE.author||COURSE.issuer||'')+' &middot; <span class="byd">Course in development</span>');
+  const NW={1:'one',2:'two',3:'three',4:'four',5:'five',6:'six',7:'seven',8:'eight',9:'nine',10:'ten',11:'eleven',12:'twelve',13:'thirteen',14:'fourteen',15:'fifteen',16:'sixteen',17:'seventeen',18:'eighteen',19:'nineteen',20:'twenty'};
+  set('cmodh','The '+(NW[MODS.length]||MODS.length)+' modules');
   set('cpre',COURSE.pre);
   set('cout',COURSE.out);
   set('cas',COURSE.as);
