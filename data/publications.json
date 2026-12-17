@@ -1,6 +1,6 @@
 {
  "_note": "Written by the nightly job from OpenAlex. Do not edit by hand. To add or hide a paper, edit overrides.json.",
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "results": [
   {
    "authorships": [
@@ -592,7 +592,7 @@
      "raw_orcid": null
     }
    ],
-   "cited_by_count": 113,
+   "cited_by_count": 114,
    "doi": "https://doi.org/10.1007/s00425-015-2452-8",
    "primary_location": {
     "doi": "https://doi.org/10.1007/s00425-015-2452-8",
@@ -9026,7 +9026,28 @@
       "type": null
      },
      "author_position": "middle",
-     "contributor_roles": [],
+     "contributor_roles": [
+      {
+       "display_name": "Data curation",
+       "id": "https://openalex.org/contributor-roles/data-curation"
+      },
+      {
+       "display_name": "Formal analysis",
+       "id": "https://openalex.org/contributor-roles/formal-analysis"
+      },
+      {
+       "display_name": "Methodology",
+       "id": "https://openalex.org/contributor-roles/methodology"
+      },
+      {
+       "display_name": "Validation",
+       "id": "https://openalex.org/contributor-roles/validation"
+      },
+      {
+       "display_name": "Writing – review & editing",
+       "id": "https://openalex.org/contributor-roles/writing-review-editing"
+      }
+     ],
      "countries": [
       "IL"
      ],
