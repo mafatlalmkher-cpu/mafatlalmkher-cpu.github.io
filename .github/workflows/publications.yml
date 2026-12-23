@@ -1,0 +1,78 @@
+name: Refresh publications and publish the site
+
+# Pages is published by this workflow, not from a branch, because a commit made
+# by the nightly job with the default token starts no branch-based Pages build.
+# Set Settings, Pages, Source to GitHub Actions once, or the site will not update.
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    # 03:17 UTC each night. GitHub runs scheduled jobs late when it is busy.
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+# One deployment at a time, and a running one is never cut off halfway.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    # A plain push carries its own content; only the nightly and manual runs read
+    # OpenAlex.
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Read OpenAlex
+        # Exits 1 when either answer is bad, which marks this run red and stops
+        # the publish job below. Yesterday's pair stays in place.
+        run: python3 scripts/refresh_publications.py
+
+      - name: Commit only when something changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/publications.json data/author.json
+          if git diff --cached --quiet; then
+            echo "Nothing changed tonight."
+          else
+            git commit -m "Refresh publication list and author figures from OpenAlex"
+            git push
+          fi
+
+  publish:
+    needs: refresh
+    # Runs on every push, and after a refresh that succeeded. A failed refresh
+    # leaves the site as it is.
+    if: always() && (github.event_name == 'push' || needs.refresh.result == 'success')
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # The tip of the branch, so a deployment carries the commit the refresh
+          # job just pushed.
+          ref: ${{ github.ref_name }}
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      - id: deploy
+        uses: actions/deploy-pages@v4
