@@ -110,8 +110,7 @@ var prep=[
 {a:'Aman Thakur and co-authors, Mafatlal M. Kher, Elyashiv Drori',t:'What domestication changed in the grape berry: a comparison of wild and domesticated grapevines from the southern Levant (working title)',j:'Research article; author list not final'}];
 var acc=[
 {a:'Yosef Zivotofsky, Mafatlal M. Kher, Hagay Yavlovich, Omer Golan, Elyashiv Drori',y:'in press',t:'Rapid and efficient <i>in vitro</i> seed germination of <i>Crataegus aronia</i> plants',j:'Seed Science and Technology. Accepted 2026. Zivotofsky and Kher contributed equally',q:'Q1 in Horticulture · JIF 4.2 · JCR 2025'},
-{a:"Mafatlal M. Kher, L. Hoch, Jyoti Solanki, Aman Thakur, N. Darkal, Ronit Yaa'ri, Elyashiv Drori, Maurizio Ciani",y:'under review',t:'Climate-relevant bioprotection in low-sulfite winemaking: stage-specific targets, mechanisms and evidence standards',j:'Trends in Food Science &amp; Technology. Review, submitted October 2026',q:'Q1 in Food Science &amp; Technology · JIF 17.4 · JCR 2025'},
-{a:'A. Dahan, D. Cochavi, G. Zeira, S. Bason, Mafatlal M. Kher, Y. Anker',y:'submitted',t:'Desalination plant brine treatment by semi-industrial thin-film photobioreactor',j:'ACS ES&amp;T Water. Research article, submitted 2026'}];
+{a:"Mafatlal M. Kher, L. Hoch, Jyoti Solanki, Aman Thakur, N. Darkal, Ronit Yaa'ri, Elyashiv Drori, Maurizio Ciani",y:'under review',t:'Climate-relevant bioprotection in low-sulfite winemaking: stage-specific targets, mechanisms and evidence standards',j:'Trends in Food Science &amp; Technology. Review, submitted October 2026',q:'Q1 in Food Science &amp; Technology · JIF 17.4 · JCR 2025'}}];
 
 var mypart={'10.22364/eeb.19.01':'Protocol paper from joint work with GSFC Agrotech, 2019 to 2020; over 11,000 reads on ResearchGate in December 2026.'};
 var recent=[
