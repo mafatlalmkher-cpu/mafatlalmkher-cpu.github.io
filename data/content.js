@@ -4,7 +4,7 @@
 
 var me='Mafatlal M. Kher';
 var appt=[
-['January 2022–January 2027','Research Fellow in plant biotechnology','Ariel University, Israel. Grape and Wine Research Group. Research on grapevine propagation and virus sanitation, field phenotyping and conservation of woody species. Mentor MSc researchers and contribute to collaborative proposals.'],
+['January 2022–January 2027','Postdoctoral Fellow in plant biotechnology','Ariel University, Israel. Grape and Wine Research Group. Research on grapevine propagation and virus sanitation, field phenotyping and conservation of woody species. Mentor MSc researchers and contribute to collaborative proposals.'],
 ['January 2018–June 2026','Scientific Advisor, freelance and remote','Prem Sarita Agri Biotech, Rajpipla, India. Occasional remote advice to a commercial micropropagation unit producing banana and bamboo, once or twice a month: standard operating procedures for media, sterilization and subculture, contamination control, quality checkpoints, staff training and production planning. The unit itself runs at more than 5,000 cultures a week.'],
 ['2019–2021','Assistant Professor of Biotechnology','GSFC University, Vadodara, India. Developed biotechnology laboratory practicals and digital teaching materials. Coordinated industry placements and convened an international webinar on plant tissue culture.'],
 ['August 2009–December 2018','Research Scholar in Botany','P.G. Department of Biosciences, Sardar Patel University, India. Studied regeneration and acclimatization of medicinal plants under Prof. M. Nataraj. Held a concurrent University Grants Commission (UGC) Project Fellowship from March 2011 to January 2014 to investigate propagation of the threatened endemic palm <i>Hyphaene dichotoma</i>.'],
