@@ -14,6 +14,7 @@ var edu=[
 ['2008','MSc, Botany, Sardar Patel University, Vallabh Vidyanagar, Gujarat, India','First Class. Studied floral nectary development in <i>Aegiceras corniculatum</i> under Prof. J.S.S. Mohan.'],
 ['2006','BSc, Botany, The Maharaja Sayajirao University of Baroda, Vadodara, Gujarat, India','Subsidiary subjects in chemistry and zoology.']];
 var edit=[
+['November 2026–present','Editorial Board Member, Journal of Integrative Horticulture','Fruit crop propagation and planting material health.'],
 ['November 2026–present','Editorial Advisory Board Member, Journal of Experimental Horticulture','Elsevier. <a href="https://www.sciencedirect.com/science/journal/30511186">Journal page</a>.'],
 ['January 2026–present','Handling Editor, Tissue Culture and Conservation Biology, Vegetos','Screen submissions in tissue culture and conservation biology, invite reviewers, evaluate their reports and assess revised manuscripts. <a href="https://link.springer.com/journal/42535">Journal page</a>.'],
 ['April 2025–present','Guest Editor, Horticulturae','Special issue “Innovations in Micropropagation of Horticultural Plants: Bridging Research and Industry.” <a href="https://www.mdpi.com/journal/horticulturae/special_issues/78U0773737">Special issue page</a>.'],
@@ -102,14 +103,15 @@ var prep=[
 {a:'Mafatlal M. Kher, Y. Harroch, A. Schwartz, Yishai Netzer',t:'From daily to biweekly: does irrigation frequency matter in deficit-irrigated Merlot?',j:'Research article from a vineyard trial with four drip irrigation frequencies; in writing'},
 {a:'Mafatlal M. Kher*, Jean Carlos Bettoni, Mahipal S. Shekhawat, Cristian Olaya, Ioannis E. Tzanetakis, Elyashiv Drori',t:'Clean blueberry planting stock through micropropagation: a roadmap from a breeding accession to certified planting material',j:'Review; second draft with the co-authors, November 2026; author list final'}, {a:'Mafatlal M. Kher, Jean Carlos Bettoni, J. Caron, J. Del Castillo Múnera, A.J. Conner, Elyashiv Drori, D. Fanourakis',t:'Acclimatization of micropropagated plants: shoot and root-zone limits to survival after transfer',j:'In writing, shared with the co-authors'},
 {a:"Mafatlal M. Kher*, Ronit Yaa'ri, Maurizio Ciani, Elyashiv Drori",t:'How crops shape fermentation communities in a warming world',j:'Perspective; draft in writing'},
-{a:'Mafatlal M. Kher, Yosef Zivotofsky, Hagay Yavlovich, Omer Golan, Elyashiv Drori',t:'Dormancy and seed germination in hawthorn',j:'Review; submission to Seeds planned for 25 December 2026'},
+{a:'Mafatlal M. Kher, Yosef Zivotofsky, Hagay Yavlovich, Omer Golan, Elyashiv Drori',t:'Dormancy and seed germination in hawthorn',j:'Review; in preparation for Seeds'},
 {a:'Mafatlal M. Kher*, Elyashiv Drori',t:'Thousands of genes, zero transgenic salt-tolerant varieties',j:'Opinion for Trends in Plant Science; submission planned between the second week of February and the second week of March 2027'},
 {a:'Shani Shecori, Mafatlal M. Kher, Aharon Azagury, Elyashiv Drori',t:'Polar constituents of grapevine (<i>Vitis vinifera</i> L.) leaf extract that suppress dopachrome formation by tyrosinase',j:'Research article'},
 {a:'Shani Shecori, Mafatlal M. Kher, Aharon Azagury, Elyashiv Drori',t:'Cultivar and harvest-season variation in tyrosinase inhibition by grapevine (<i>Vitis vinifera</i> L.) leaf extracts',j:'Research article; in revision, target journal Horticulturae'},
 {a:'Aman Thakur and co-authors, Mafatlal M. Kher, Elyashiv Drori',t:'What domestication changed in the grape berry: a comparison of wild and domesticated grapevines from the southern Levant (working title)',j:'Research article; author list not final'}];
 var acc=[
 {a:'Yosef Zivotofsky, Mafatlal M. Kher, Hagay Yavlovich, Omer Golan, Elyashiv Drori',y:'in press',t:'Rapid and efficient <i>in vitro</i> seed germination of <i>Crataegus aronia</i> plants',j:'Seed Science and Technology. Accepted 2026. Zivotofsky and Kher contributed equally',q:'Q1 in Horticulture · JIF 4.2 · JCR 2025'},
-{a:"Mafatlal M. Kher, L. Hoch, Jyoti Solanki, Aman Thakur, N. Darkal, Ronit Yaa'ri, Elyashiv Drori, Maurizio Ciani",y:'under review',t:'Climate-relevant bioprotection in low-sulfite winemaking: stage-specific targets, mechanisms and evidence standards',j:'Trends in Food Science &amp; Technology. Review, submitted October 2026',q:'Q1 in Food Science &amp; Technology · JIF 17.4 · JCR 2025'}];
+{a:"Mafatlal M. Kher, L. Hoch, Jyoti Solanki, Aman Thakur, N. Darkal, Ronit Yaa'ri, Elyashiv Drori, Maurizio Ciani",y:'under review',t:'Climate-relevant bioprotection in low-sulfite winemaking: stage-specific targets, mechanisms and evidence standards',j:'Trends in Food Science &amp; Technology. Review, submitted October 2026',q:'Q1 in Food Science &amp; Technology · JIF 17.4 · JCR 2025'},
+{a:'A. Dahan, D. Cochavi, G. Zeira, S. Bason, Mafatlal M. Kher, Y. Anker',y:'submitted',t:'Desalination plant brine treatment by semi-industrial thin-film photobioreactor',j:'ACS ES&amp;T Water. Research article, submitted 2026'}];
 
 var mypart={'10.22364/eeb.19.01':'Protocol paper from joint work with GSFC Agrotech, 2019 to 2020; over 11,000 reads on ResearchGate in December 2026.'};
 var recent=[
