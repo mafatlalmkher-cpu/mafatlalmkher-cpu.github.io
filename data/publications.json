@@ -1,6 +1,6 @@
 {
  "_note": "Written by the nightly job from OpenAlex. Do not edit by hand. To add or hide a paper, edit overrides.json.",
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "results": [
   {
    "authorships": [
@@ -9433,6 +9433,72 @@
    "authorships": [
     {
      "acted_on_behalf_of": [],
+     "affiliations": [],
+     "author": {
+      "display_name": "Mafatlal M. Kher",
+      "id": "https://openalex.org/A5037090350",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-5600-0040"
+      ],
+      "orcid": "https://orcid.org/0000-0001-5600-0040",
+      "type": null
+     },
+     "author_position": "first",
+     "contributor_roles": [],
+     "countries": [],
+     "institutions": [],
+     "is_corresponding": false,
+     "raw_affiliation_strings": [],
+     "raw_author_name": "Mafatlal M. Kher",
+     "raw_orcid": null
+    },
+    {
+     "acted_on_behalf_of": [],
+     "affiliations": [],
+     "author": {
+      "display_name": "Murugan NATARAJ",
+      "id": "https://openalex.org/A5037236380",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-1186-9778"
+      ],
+      "orcid": "https://orcid.org/0000-0002-1186-9778",
+      "type": null
+     },
+     "author_position": "last",
+     "contributor_roles": [],
+     "countries": [],
+     "institutions": [],
+     "is_corresponding": true,
+     "raw_affiliation_strings": [],
+     "raw_author_name": "M. Nataraj",
+     "raw_orcid": null
+    }
+   ],
+   "cited_by_count": 10,
+   "doi": null,
+   "primary_location": {
+    "doi": null,
+    "id": "mag:2556740653",
+    "is_accepted": false,
+    "is_oa": true,
+    "is_published": false,
+    "landing_page_url": "http://eeb.lu.lv/EEB/201510/EEB_13_Kher.pdf",
+    "license": null,
+    "license_id": null,
+    "pdf_url": "https://eeb.lu.lv/EEB/201510/EEB_13_Kher.pdf",
+    "raw_source_name": null,
+    "raw_type": null,
+    "source": null,
+    "version": null
+   },
+   "publication_year": 2015,
+   "title": "Effect of sulfuric acid treatment on breaking of seed dormancy and germination of Indian doum palm, Hyphaene dichotoma, a threatened and endemic palm",
+   "type": "article"
+  },
+  {
+   "authorships": [
+    {
+     "acted_on_behalf_of": [],
      "affiliations": [
       {
        "institution_ids": [
@@ -9776,72 +9842,6 @@
    "publication_year": 2016,
    "title": "African Sandalwood or Nepalese Sandalwood: a Brief Synthesis",
    "type": "review"
-  },
-  {
-   "authorships": [
-    {
-     "acted_on_behalf_of": [],
-     "affiliations": [],
-     "author": {
-      "display_name": "Mafatlal M. Kher",
-      "id": "https://openalex.org/A5037090350",
-      "observed_orcids": [
-       "https://orcid.org/0000-0001-5600-0040"
-      ],
-      "orcid": "https://orcid.org/0000-0001-5600-0040",
-      "type": null
-     },
-     "author_position": "first",
-     "contributor_roles": [],
-     "countries": [],
-     "institutions": [],
-     "is_corresponding": false,
-     "raw_affiliation_strings": [],
-     "raw_author_name": "Mafatlal M. Kher",
-     "raw_orcid": null
-    },
-    {
-     "acted_on_behalf_of": [],
-     "affiliations": [],
-     "author": {
-      "display_name": "Murugan NATARAJ",
-      "id": "https://openalex.org/A5037236380",
-      "observed_orcids": [
-       "https://orcid.org/0000-0002-1186-9778"
-      ],
-      "orcid": "https://orcid.org/0000-0002-1186-9778",
-      "type": null
-     },
-     "author_position": "last",
-     "contributor_roles": [],
-     "countries": [],
-     "institutions": [],
-     "is_corresponding": true,
-     "raw_affiliation_strings": [],
-     "raw_author_name": "M. Nataraj",
-     "raw_orcid": null
-    }
-   ],
-   "cited_by_count": 9,
-   "doi": null,
-   "primary_location": {
-    "doi": null,
-    "id": "mag:2556740653",
-    "is_accepted": false,
-    "is_oa": true,
-    "is_published": false,
-    "landing_page_url": "http://eeb.lu.lv/EEB/201510/EEB_13_Kher.pdf",
-    "license": null,
-    "license_id": null,
-    "pdf_url": "https://eeb.lu.lv/EEB/201510/EEB_13_Kher.pdf",
-    "raw_source_name": null,
-    "raw_type": null,
-    "source": null,
-    "version": null
-   },
-   "publication_year": 2015,
-   "title": "Effect of sulfuric acid treatment on breaking of seed dormancy and germination of Indian doum palm, Hyphaene dichotoma, a threatened and endemic palm",
-   "type": "article"
   },
   {
    "authorships": [
