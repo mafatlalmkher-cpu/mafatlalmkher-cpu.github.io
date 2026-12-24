@@ -21,7 +21,8 @@ var edit=[
 ['August 2023–December 2026','Editorial Board Member, BMC Plant Biology','Springer Nature. <a href="https://bmcplantbiol.biomedcentral.com/">Journal page</a>.']];
 var aw=[
 ['2025 and 2026','Springer Nature Editor of Distinction Awards, BMC Plant Biology','Editorial Contribution Award and Author Service Award, given in both years.'],
-['2025','Association of Applied Biologists travel grant','£350 to present a grapevine virology poster at International Advances in Plant Virology, Murcia, Spain. Ariel University provided additional conference travel support.'],
+['2025','Association of Applied Biologists travel grant','£350 to present a grapevine virology poster at International Advances in Plant Virology, Murcia, Spain.'],
+['2025','Ariel University conference grant','$1,200 toward the same meeting, International Advances in Plant Virology, Murcia, Spain.'],
 ['February 2018','Outstanding Reviewer Award, Industrial Crops and Products','Given by the editors of <i>Industrial Crops and Products</i>, Elsevier.'],
 ['December 2016','Outstanding Reviewer Award, Scientia Horticulturae','Given by the editors of <i>Scientia Horticulturae</i>, Elsevier.']];
 var tk1=[
