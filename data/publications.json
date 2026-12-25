@@ -1,6 +1,6 @@
 {
  "_note": "Written by the nightly job from OpenAlex. Do not edit by hand. To add or hide a paper, edit overrides.json.",
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "results": [
   {
    "authorships": [
@@ -6422,6 +6422,180 @@
      "acted_on_behalf_of": [],
      "affiliations": [
       {
+       "institution_ids": [
+        "https://openalex.org/I57085157"
+       ],
+       "raw_affiliation_string": "B.R. Doshi School of Biosciences, Sardar Patel University, Sardar Patel Maidan, Vadtal Road., P. O. Box 39, Vallabh Vidyanagar, Gujarat, 388120, India"
+      }
+     ],
+     "author": {
+      "display_name": "Mafatlal M. Kher",
+      "id": "https://openalex.org/A5037090350",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-5600-0040"
+      ],
+      "orcid": "https://orcid.org/0000-0001-5600-0040",
+      "type": null
+     },
+     "author_position": "first",
+     "contributor_roles": [],
+     "countries": [
+      "IN"
+     ],
+     "institutions": [
+      {
+       "country_code": "IN",
+       "display_name": "Sardar Patel University",
+       "id": "https://openalex.org/I57085157",
+       "lineage": [
+        "https://openalex.org/I57085157"
+       ],
+       "ror": "https://ror.org/05kfstc28",
+       "type": "education"
+      }
+     ],
+     "is_corresponding": true,
+     "raw_affiliation_strings": [
+      "B.R. Doshi School of Biosciences, Sardar Patel University, Sardar Patel Maidan, Vadtal Road., P. O. Box 39, Vallabh Vidyanagar, Gujarat, 388120, India"
+     ],
+     "raw_author_name": "Mafatlal M. Kher",
+     "raw_orcid": null
+    },
+    {
+     "acted_on_behalf_of": [],
+     "affiliations": [
+      {
+       "institution_ids": [
+        "https://openalex.org/I57085157"
+       ],
+       "raw_affiliation_string": "B.R. Doshi School of Biosciences, Sardar Patel University, Sardar Patel Maidan, Vadtal Road., P. O. Box 39, Vallabh Vidyanagar, Gujarat, 388120, India"
+      }
+     ],
+     "author": {
+      "display_name": "Murugan NATARAJ",
+      "id": "https://openalex.org/A5037236380",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-1186-9778"
+      ],
+      "orcid": "https://orcid.org/0000-0002-1186-9778",
+      "type": null
+     },
+     "author_position": "middle",
+     "contributor_roles": [],
+     "countries": [
+      "IN"
+     ],
+     "institutions": [
+      {
+       "country_code": "IN",
+       "display_name": "Sardar Patel University",
+       "id": "https://openalex.org/I57085157",
+       "lineage": [
+        "https://openalex.org/I57085157"
+       ],
+       "ror": "https://ror.org/05kfstc28",
+       "type": "education"
+      }
+     ],
+     "is_corresponding": true,
+     "raw_affiliation_strings": [
+      "B.R. Doshi School of Biosciences, Sardar Patel University, Sardar Patel Maidan, Vadtal Road., P. O. Box 39, Vallabh Vidyanagar, Gujarat, 388120, India"
+     ],
+     "raw_author_name": "M. Nataraj",
+     "raw_orcid": null
+    },
+    {
+     "acted_on_behalf_of": [],
+     "affiliations": [
+      {
+       "institution_ids": [],
+       "raw_affiliation_string": "P. O. Box 7, Miki-cho post office, Ikenobe 3011-2, Kagawa-Ken, 761-0799, Japan"
+      }
+     ],
+     "author": {
+      "display_name": "Jaime A. Teixeira da Silva",
+      "id": "https://openalex.org/A5087016011",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-3299-2772"
+      ],
+      "orcid": "https://orcid.org/0000-0003-3299-2772",
+      "type": null
+     },
+     "author_position": "last",
+     "contributor_roles": [],
+     "countries": [
+      "JP"
+     ],
+     "institutions": [],
+     "is_corresponding": true,
+     "raw_affiliation_strings": [
+      "P. O. Box 7, Miki-cho post office, Ikenobe 3011-2, Kagawa-Ken, 761-0799, Japan"
+     ],
+     "raw_author_name": "Jaime A. Teixeira da Silva",
+     "raw_orcid": null
+    }
+   ],
+   "cited_by_count": 15,
+   "doi": "https://doi.org/10.1007/s12210-015-0478-2",
+   "primary_location": {
+    "doi": "https://doi.org/10.1007/s12210-015-0478-2",
+    "id": "doi:10.1007/s12210-015-0478-2",
+    "is_accepted": true,
+    "is_oa": false,
+    "is_published": true,
+    "landing_page_url": "https://doi.org/10.1007/s12210-015-0478-2",
+    "license": null,
+    "license_id": null,
+    "pdf_url": null,
+    "raw_source_name": "Rendiconti Lincei",
+    "raw_type": "journal-article",
+    "source": {
+     "display_name": "Rendiconti Lincei",
+     "host_organization": "https://openalex.org/P4310319900",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319900",
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Science+Business Media",
+      "Springer Nature"
+     ],
+     "host_organization_name": "Springer Science+Business Media",
+     "id": "https://openalex.org/S4210224264",
+     "is_core": true,
+     "is_in_doaj": false,
+     "is_oa": false,
+     "is_suspected_hijacked": false,
+     "issn": [
+      "1120-6349",
+      "1720-0776",
+      "2037-4631",
+      "2385-2623"
+     ],
+     "issn_l": "1120-6349",
+     "listed_in": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-d",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-1"
+     ],
+     "type": "journal"
+    },
+    "version": "publishedVersion"
+   },
+   "publication_year": 2015,
+   "title": "Micropropagation of Crataeva L. species",
+   "type": "review"
+  },
+  {
+   "authorships": [
+    {
+     "acted_on_behalf_of": [],
+     "affiliations": [
+      {
        "institution_ids": [],
        "raw_affiliation_string": "P. O. Box 7, Miki-cho Post Office, Ikenobe 3011-2, 761-0799, Kagawa-Ken, Japan"
       }
@@ -6700,180 +6874,6 @@
    },
    "publication_year": 2017,
    "title": "Santalum molecular biology: molecular markers for genetic diversity, phylogenetics and taxonomy, and genetic transformation",
-   "type": "review"
-  },
-  {
-   "authorships": [
-    {
-     "acted_on_behalf_of": [],
-     "affiliations": [
-      {
-       "institution_ids": [
-        "https://openalex.org/I57085157"
-       ],
-       "raw_affiliation_string": "B.R. Doshi School of Biosciences, Sardar Patel University, Sardar Patel Maidan, Vadtal Road., P. O. Box 39, Vallabh Vidyanagar, Gujarat, 388120, India"
-      }
-     ],
-     "author": {
-      "display_name": "Mafatlal M. Kher",
-      "id": "https://openalex.org/A5037090350",
-      "observed_orcids": [
-       "https://orcid.org/0000-0001-5600-0040"
-      ],
-      "orcid": "https://orcid.org/0000-0001-5600-0040",
-      "type": null
-     },
-     "author_position": "first",
-     "contributor_roles": [],
-     "countries": [
-      "IN"
-     ],
-     "institutions": [
-      {
-       "country_code": "IN",
-       "display_name": "Sardar Patel University",
-       "id": "https://openalex.org/I57085157",
-       "lineage": [
-        "https://openalex.org/I57085157"
-       ],
-       "ror": "https://ror.org/05kfstc28",
-       "type": "education"
-      }
-     ],
-     "is_corresponding": true,
-     "raw_affiliation_strings": [
-      "B.R. Doshi School of Biosciences, Sardar Patel University, Sardar Patel Maidan, Vadtal Road., P. O. Box 39, Vallabh Vidyanagar, Gujarat, 388120, India"
-     ],
-     "raw_author_name": "Mafatlal M. Kher",
-     "raw_orcid": null
-    },
-    {
-     "acted_on_behalf_of": [],
-     "affiliations": [
-      {
-       "institution_ids": [
-        "https://openalex.org/I57085157"
-       ],
-       "raw_affiliation_string": "B.R. Doshi School of Biosciences, Sardar Patel University, Sardar Patel Maidan, Vadtal Road., P. O. Box 39, Vallabh Vidyanagar, Gujarat, 388120, India"
-      }
-     ],
-     "author": {
-      "display_name": "Murugan NATARAJ",
-      "id": "https://openalex.org/A5037236380",
-      "observed_orcids": [
-       "https://orcid.org/0000-0002-1186-9778"
-      ],
-      "orcid": "https://orcid.org/0000-0002-1186-9778",
-      "type": null
-     },
-     "author_position": "middle",
-     "contributor_roles": [],
-     "countries": [
-      "IN"
-     ],
-     "institutions": [
-      {
-       "country_code": "IN",
-       "display_name": "Sardar Patel University",
-       "id": "https://openalex.org/I57085157",
-       "lineage": [
-        "https://openalex.org/I57085157"
-       ],
-       "ror": "https://ror.org/05kfstc28",
-       "type": "education"
-      }
-     ],
-     "is_corresponding": true,
-     "raw_affiliation_strings": [
-      "B.R. Doshi School of Biosciences, Sardar Patel University, Sardar Patel Maidan, Vadtal Road., P. O. Box 39, Vallabh Vidyanagar, Gujarat, 388120, India"
-     ],
-     "raw_author_name": "M. Nataraj",
-     "raw_orcid": null
-    },
-    {
-     "acted_on_behalf_of": [],
-     "affiliations": [
-      {
-       "institution_ids": [],
-       "raw_affiliation_string": "P. O. Box 7, Miki-cho post office, Ikenobe 3011-2, Kagawa-Ken, 761-0799, Japan"
-      }
-     ],
-     "author": {
-      "display_name": "Jaime A. Teixeira da Silva",
-      "id": "https://openalex.org/A5087016011",
-      "observed_orcids": [
-       "https://orcid.org/0000-0003-3299-2772"
-      ],
-      "orcid": "https://orcid.org/0000-0003-3299-2772",
-      "type": null
-     },
-     "author_position": "last",
-     "contributor_roles": [],
-     "countries": [
-      "JP"
-     ],
-     "institutions": [],
-     "is_corresponding": true,
-     "raw_affiliation_strings": [
-      "P. O. Box 7, Miki-cho post office, Ikenobe 3011-2, Kagawa-Ken, 761-0799, Japan"
-     ],
-     "raw_author_name": "Jaime A. Teixeira da Silva",
-     "raw_orcid": null
-    }
-   ],
-   "cited_by_count": 14,
-   "doi": "https://doi.org/10.1007/s12210-015-0478-2",
-   "primary_location": {
-    "doi": "https://doi.org/10.1007/s12210-015-0478-2",
-    "id": "doi:10.1007/s12210-015-0478-2",
-    "is_accepted": true,
-    "is_oa": false,
-    "is_published": true,
-    "landing_page_url": "https://doi.org/10.1007/s12210-015-0478-2",
-    "license": null,
-    "license_id": null,
-    "pdf_url": null,
-    "raw_source_name": "Rendiconti Lincei",
-    "raw_type": "journal-article",
-    "source": {
-     "display_name": "Rendiconti Lincei",
-     "host_organization": "https://openalex.org/P4310319900",
-     "host_organization_lineage": [
-      "https://openalex.org/P4310319900",
-      "https://openalex.org/P4310319965"
-     ],
-     "host_organization_lineage_names": [
-      "Springer Science+Business Media",
-      "Springer Nature"
-     ],
-     "host_organization_name": "Springer Science+Business Media",
-     "id": "https://openalex.org/S4210224264",
-     "is_core": true,
-     "is_in_doaj": false,
-     "is_oa": false,
-     "is_suspected_hijacked": false,
-     "issn": [
-      "1120-6349",
-      "1720-0776",
-      "2037-4631",
-      "2385-2623"
-     ],
-     "issn_l": "1120-6349",
-     "listed_in": [
-      "anvur-class-a",
-      "anvur-scientific",
-      "cwts-core",
-      "dongbi-d",
-      "norway-1",
-      "poland-70",
-      "russia-white-list-1"
-     ],
-     "type": "journal"
-    },
-    "version": "publishedVersion"
-   },
-   "publication_year": 2015,
-   "title": "Micropropagation of Crataeva L. species",
    "type": "review"
   },
   {
