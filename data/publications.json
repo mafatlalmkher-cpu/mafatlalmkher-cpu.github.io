@@ -1,6 +1,6 @@
 {
  "_note": "Written by the nightly job from OpenAlex. Do not edit by hand. To add or hide a paper, edit overrides.json.",
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "results": [
   {
    "authorships": [
@@ -2361,7 +2361,7 @@
      "raw_orcid": null
     }
    ],
-   "cited_by_count": 36,
+   "cited_by_count": 37,
    "doi": "https://doi.org/10.1007/s00468-021-02243-3",
    "primary_location": {
     "doi": "https://doi.org/10.1007/s00468-021-02243-3",
