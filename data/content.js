@@ -117,5 +117,5 @@ var mypart={'10.22364/eeb.19.01':'Protocol paper from joint work with GSFC Agrot
 var recent=[
 ['November 2026','Editorial Advisory Board, Journal of Experimental Horticulture','Joined the advisory board. <a href="https://www.sciencedirect.com/science/journal/30511186">Journal page</a>.'],
 ['May 2026','Springer Nature Editor of Distinction Awards','Editorial Contribution and Author Service Awards for <i>BMC Plant Biology</i>, for the second year. <a href="https://bmcplantbiol.biomedcentral.com/">Journal page</a>.'],
-['2026','New KKL-JNF grant','Propagation and drought tolerance of Saharan and Guadalupe cypresses, 2026 to 2028, as Co-PI.'],
+['2026','New KKL-JNF grant','Propagation and drought tolerance of Saharan and Guadalupe cypresses, January 2026 to December 2028 (3 years), as Co-PI.'],
 ['January 2026','Handling Editor, Vegetos','Handling submissions in tissue culture and conservation biology. <a href="https://link.springer.com/journal/42535">Journal page</a>.']];
