@@ -14,7 +14,6 @@ var edu=[
 ['2008','MSc, Botany, Sardar Patel University, Vallabh Vidyanagar, Gujarat, India','First Class. Studied floral nectary development in <i>Aegiceras corniculatum</i> under Prof. J.S.S. Mohan.'],
 ['2006','BSc, Botany, The Maharaja Sayajirao University of Baroda, Vadodara, Gujarat, India','Subsidiary subjects in chemistry and zoology.']];
 var edit=[
-['November 2026–present','Editorial Board Member, Journal of Integrative Horticulture','Fruit crop propagation and planting material health.'],
 ['November 2026–present','Editorial Advisory Board Member, Journal of Experimental Horticulture','Elsevier. <a href="https://www.sciencedirect.com/science/journal/30511186">Journal page</a>.'],
 ['January 2026–present','Handling Editor, Tissue Culture and Conservation Biology, Vegetos','Screen submissions in tissue culture and conservation biology, invite reviewers, evaluate their reports and assess revised manuscripts. <a href="https://link.springer.com/journal/42535">Journal page</a>.'],
 ['April 2025–present','Guest Editor, Horticulturae','Special issue “Innovations in Micropropagation of Horticultural Plants: Bridging Research and Industry.” <a href="https://www.mdpi.com/journal/horticulturae/special_issues/78U0773737">Special issue page</a>.'],
