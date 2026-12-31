@@ -1,6 +1,6 @@
 {
  "_note": "Written by the nightly job from OpenAlex. Do not edit by hand. To add or hide a paper, edit overrides.json.",
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "results": [
   {
    "authorships": [
@@ -5367,218 +5367,6 @@
      "acted_on_behalf_of": [],
      "affiliations": [
       {
-       "institution_ids": [],
-       "raw_affiliation_string": "School of Science, GSFC University, Fertilizernagar, Vadodara, 391750, Gujarat, India. mafatlalmkher@gmail.com"
-      },
-      {
-       "institution_ids": [],
-       "raw_affiliation_string": "School of Science, GSFC University, Fertilizernagar, Vadodara, 391750, Gujarat, India"
-      }
-     ],
-     "author": {
-      "display_name": "Mafatlal M. Kher",
-      "id": "https://openalex.org/A5037090350",
-      "observed_orcids": [
-       "https://orcid.org/0000-0001-5600-0040"
-      ],
-      "orcid": "https://orcid.org/0000-0001-5600-0040",
-      "type": null
-     },
-     "author_position": "first",
-     "contributor_roles": [],
-     "countries": [
-      "IN"
-     ],
-     "institutions": [],
-     "is_corresponding": true,
-     "raw_affiliation_strings": [
-      "School of Science, GSFC University, Fertilizernagar, Vadodara, 391750, Gujarat, India. mafatlalmkher@gmail.com",
-      "School of Science, GSFC University, Fertilizernagar, Vadodara, 391750, Gujarat, India"
-     ],
-     "raw_author_name": "Mafatlal M. Kher",
-     "raw_orcid": "https://orcid.org/0000-0001-5600-0040"
-    },
-    {
-     "acted_on_behalf_of": [],
-     "affiliations": [
-      {
-       "institution_ids": [
-        "https://openalex.org/I4210089590"
-       ],
-       "raw_affiliation_string": "Department of Botany, Kanchi Mamunivar Center for Postgraduate Studies, Puducherry, 605 008, India"
-      }
-     ],
-     "author": {
-      "display_name": "Mahipal S. Shekhawat",
-      "id": "https://openalex.org/A5073118819",
-      "observed_orcids": [
-       "https://orcid.org/0000-0002-0990-8766"
-      ],
-      "orcid": "https://orcid.org/0000-0002-0990-8766",
-      "type": null
-     },
-     "author_position": "middle",
-     "contributor_roles": [],
-     "countries": [
-      "IN"
-     ],
-     "institutions": [
-      {
-       "country_code": "IN",
-       "display_name": "Kanchi Mamunivar Centre for Post Graduate Studies",
-       "id": "https://openalex.org/I4210089590",
-       "lineage": [
-        "https://openalex.org/I4210089590"
-       ],
-       "ror": "https://ror.org/00bsyjc58",
-       "type": "education"
-      }
-     ],
-     "is_corresponding": false,
-     "raw_affiliation_strings": [
-      "Department of Botany, Kanchi Mamunivar Center for Postgraduate Studies, Puducherry, 605 008, India"
-     ],
-     "raw_author_name": "Mahipal S. Shekhawat",
-     "raw_orcid": null
-    },
-    {
-     "acted_on_behalf_of": [],
-     "affiliations": [
-      {
-       "institution_ids": [
-        "https://openalex.org/I57085157"
-       ],
-       "raw_affiliation_string": "P.G. Department of Biosciences, Sardar Patel University, Sardar Patel Maidan, Vadtal Road, P. O. Box no. 39, Vallabh Vidyanagar, Gujarat, 388120, India"
-      }
-     ],
-     "author": {
-      "display_name": "Murugan NATARAJ",
-      "id": "https://openalex.org/A5037236380",
-      "observed_orcids": [
-       "https://orcid.org/0000-0002-1186-9778"
-      ],
-      "orcid": "https://orcid.org/0000-0002-1186-9778",
-      "type": null
-     },
-     "author_position": "middle",
-     "contributor_roles": [],
-     "countries": [
-      "IN"
-     ],
-     "institutions": [
-      {
-       "country_code": "IN",
-       "display_name": "Sardar Patel University",
-       "id": "https://openalex.org/I57085157",
-       "lineage": [
-        "https://openalex.org/I57085157"
-       ],
-       "ror": "https://ror.org/05kfstc28",
-       "type": "education"
-      }
-     ],
-     "is_corresponding": false,
-     "raw_affiliation_strings": [
-      "P.G. Department of Biosciences, Sardar Patel University, Sardar Patel Maidan, Vadtal Road, P. O. Box no. 39, Vallabh Vidyanagar, Gujarat, 388120, India"
-     ],
-     "raw_author_name": "M. Nataraj",
-     "raw_orcid": null
-    },
-    {
-     "acted_on_behalf_of": [],
-     "affiliations": [
-      {
-       "institution_ids": [],
-       "raw_affiliation_string": "Independent researcher, Miki-cho Post Office, P. O. Box no. 7, Ikenobe, Kagawa-ken, 3011-2, 761-0799, Japan"
-      }
-     ],
-     "author": {
-      "display_name": "Jaime A. Teixeira da Silva",
-      "id": "https://openalex.org/A5087016011",
-      "observed_orcids": [
-       "https://orcid.org/0000-0003-3299-2772"
-      ],
-      "orcid": "https://orcid.org/0000-0003-3299-2772",
-      "type": null
-     },
-     "author_position": "last",
-     "contributor_roles": [],
-     "countries": [
-      "JP"
-     ],
-     "institutions": [],
-     "is_corresponding": false,
-     "raw_affiliation_strings": [
-      "Independent researcher, Miki-cho Post Office, P. O. Box no. 7, Ikenobe, Kagawa-ken, 3011-2, 761-0799, Japan"
-     ],
-     "raw_author_name": "Jaime A. Teixeira da Silva",
-     "raw_orcid": null
-    }
-   ],
-   "cited_by_count": 18,
-   "doi": "https://doi.org/10.1007/s00253-020-10714-9",
-   "primary_location": {
-    "doi": "https://doi.org/10.1007/s00253-020-10714-9",
-    "id": "doi:10.1007/s00253-020-10714-9",
-    "is_accepted": true,
-    "is_oa": false,
-    "is_published": true,
-    "landing_page_url": "https://doi.org/10.1007/s00253-020-10714-9",
-    "license": null,
-    "license_id": null,
-    "pdf_url": null,
-    "raw_source_name": "Applied Microbiology and Biotechnology",
-    "raw_type": "journal-article",
-    "source": {
-     "display_name": "Applied Microbiology and Biotechnology",
-     "host_organization": "https://openalex.org/P4310319900",
-     "host_organization_lineage": [
-      "https://openalex.org/P4310319900",
-      "https://openalex.org/P4310319965"
-     ],
-     "host_organization_lineage_names": [
-      "Springer Science+Business Media",
-      "Springer Nature"
-     ],
-     "host_organization_name": "Springer Science+Business Media",
-     "id": "https://openalex.org/S70979998",
-     "is_core": true,
-     "is_in_doaj": true,
-     "is_oa": false,
-     "is_suspected_hijacked": false,
-     "issn": [
-      "0175-7598",
-      "1432-0614"
-     ],
-     "issn_l": "0175-7598",
-     "listed_in": [
-      "cwts-core",
-      "doaj",
-      "dongbi-b",
-      "doyens",
-      "erih-plus",
-      "jufo-2",
-      "ki-jl-1",
-      "medline",
-      "norway-1",
-      "poland-100",
-      "russia-white-list-1",
-      "vabb-shw"
-     ],
-     "type": "journal"
-    },
-    "version": "publishedVersion"
-   },
-   "publication_year": 2020,
-   "title": "Indian sarsaparilla, Hemidesmus indicus (L.) R. Br. ex Schult: tissue culture studies",
-   "type": "review"
-  },
-  {
-   "authorships": [
-    {
-     "acted_on_behalf_of": [],
-     "affiliations": [
-      {
        "institution_ids": [
         "https://openalex.org/I57085157"
        ],
@@ -5810,6 +5598,219 @@
    "publication_year": 2016,
    "title": "Phytostimulatory effect of indole-3-acetic acid by Enterobacter cloacae SN19 isolated from Teramnus labialis (L. f.) Spreng rhizosphere",
    "type": "article"
+  },
+  {
+   "authorships": [
+    {
+     "acted_on_behalf_of": [],
+     "affiliations": [
+      {
+       "institution_ids": [],
+       "raw_affiliation_string": "School of Science, GSFC University, Fertilizernagar, Vadodara, 391750, Gujarat, India. mafatlalmkher@gmail.com"
+      },
+      {
+       "institution_ids": [],
+       "raw_affiliation_string": "School of Science, GSFC University, Fertilizernagar, Vadodara, 391750, Gujarat, India"
+      }
+     ],
+     "author": {
+      "display_name": "Mafatlal M. Kher",
+      "id": "https://openalex.org/A5037090350",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-5600-0040"
+      ],
+      "orcid": "https://orcid.org/0000-0001-5600-0040",
+      "type": null
+     },
+     "author_position": "first",
+     "contributor_roles": [],
+     "countries": [
+      "IN"
+     ],
+     "institutions": [],
+     "is_corresponding": true,
+     "raw_affiliation_strings": [
+      "School of Science, GSFC University, Fertilizernagar, Vadodara, 391750, Gujarat, India. mafatlalmkher@gmail.com",
+      "School of Science, GSFC University, Fertilizernagar, Vadodara, 391750, Gujarat, India"
+     ],
+     "raw_author_name": "Mafatlal M. Kher",
+     "raw_orcid": "https://orcid.org/0000-0001-5600-0040"
+    },
+    {
+     "acted_on_behalf_of": [],
+     "affiliations": [
+      {
+       "institution_ids": [
+        "https://openalex.org/I4210089590"
+       ],
+       "raw_affiliation_string": "Department of Botany, Kanchi Mamunivar Center for Postgraduate Studies, Puducherry, 605 008, India"
+      }
+     ],
+     "author": {
+      "display_name": "Mahipal S. Shekhawat",
+      "id": "https://openalex.org/A5073118819",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-0990-8766"
+      ],
+      "orcid": "https://orcid.org/0000-0002-0990-8766",
+      "type": null
+     },
+     "author_position": "middle",
+     "contributor_roles": [],
+     "countries": [
+      "IN"
+     ],
+     "institutions": [
+      {
+       "country_code": "IN",
+       "display_name": "Kanchi Mamunivar Centre for Post Graduate Studies",
+       "id": "https://openalex.org/I4210089590",
+       "lineage": [
+        "https://openalex.org/I4210089590"
+       ],
+       "ror": "https://ror.org/00bsyjc58",
+       "type": "education"
+      }
+     ],
+     "is_corresponding": false,
+     "raw_affiliation_strings": [
+      "Department of Botany, Kanchi Mamunivar Center for Postgraduate Studies, Puducherry, 605 008, India"
+     ],
+     "raw_author_name": "Mahipal S. Shekhawat",
+     "raw_orcid": null
+    },
+    {
+     "acted_on_behalf_of": [],
+     "affiliations": [
+      {
+       "institution_ids": [
+        "https://openalex.org/I57085157"
+       ],
+       "raw_affiliation_string": "P.G. Department of Biosciences, Sardar Patel University, Sardar Patel Maidan, Vadtal Road, P. O. Box no. 39, Vallabh Vidyanagar, Gujarat, 388120, India"
+      }
+     ],
+     "author": {
+      "display_name": "Murugan NATARAJ",
+      "id": "https://openalex.org/A5037236380",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-1186-9778"
+      ],
+      "orcid": "https://orcid.org/0000-0002-1186-9778",
+      "type": null
+     },
+     "author_position": "middle",
+     "contributor_roles": [],
+     "countries": [
+      "IN"
+     ],
+     "institutions": [
+      {
+       "country_code": "IN",
+       "display_name": "Sardar Patel University",
+       "id": "https://openalex.org/I57085157",
+       "lineage": [
+        "https://openalex.org/I57085157"
+       ],
+       "ror": "https://ror.org/05kfstc28",
+       "type": "education"
+      }
+     ],
+     "is_corresponding": false,
+     "raw_affiliation_strings": [
+      "P.G. Department of Biosciences, Sardar Patel University, Sardar Patel Maidan, Vadtal Road, P. O. Box no. 39, Vallabh Vidyanagar, Gujarat, 388120, India"
+     ],
+     "raw_author_name": "M. Nataraj",
+     "raw_orcid": null
+    },
+    {
+     "acted_on_behalf_of": [],
+     "affiliations": [
+      {
+       "institution_ids": [],
+       "raw_affiliation_string": "Independent researcher, Miki-cho Post Office, P. O. Box no. 7, Ikenobe, Kagawa-ken, 3011-2, 761-0799, Japan"
+      }
+     ],
+     "author": {
+      "display_name": "Jaime A. Teixeira da Silva",
+      "id": "https://openalex.org/A5087016011",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-3299-2772"
+      ],
+      "orcid": "https://orcid.org/0000-0003-3299-2772",
+      "type": null
+     },
+     "author_position": "last",
+     "contributor_roles": [],
+     "countries": [
+      "JP"
+     ],
+     "institutions": [],
+     "is_corresponding": false,
+     "raw_affiliation_strings": [
+      "Independent researcher, Miki-cho Post Office, P. O. Box no. 7, Ikenobe, Kagawa-ken, 3011-2, 761-0799, Japan"
+     ],
+     "raw_author_name": "Jaime A. Teixeira da Silva",
+     "raw_orcid": null
+    }
+   ],
+   "cited_by_count": 18,
+   "doi": "https://doi.org/10.1007/s00253-020-10714-9",
+   "primary_location": {
+    "doi": "https://doi.org/10.1007/s00253-020-10714-9",
+    "id": "doi:10.1007/s00253-020-10714-9",
+    "is_accepted": true,
+    "is_oa": false,
+    "is_published": true,
+    "landing_page_url": "https://doi.org/10.1007/s00253-020-10714-9",
+    "license": null,
+    "license_id": null,
+    "pdf_url": null,
+    "raw_source_name": "Applied Microbiology and Biotechnology",
+    "raw_type": "journal-article",
+    "source": {
+     "display_name": "Applied Microbiology and Biotechnology",
+     "host_organization": "https://openalex.org/P4310319900",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319900",
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Science+Business Media",
+      "Springer Nature"
+     ],
+     "host_organization_name": "Springer Science+Business Media",
+     "id": "https://openalex.org/S70979998",
+     "is_core": true,
+     "is_in_doaj": true,
+     "is_oa": false,
+     "is_suspected_hijacked": false,
+     "issn": [
+      "0175-7598",
+      "1432-0614"
+     ],
+     "issn_l": "0175-7598",
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "dongbi-b",
+      "doyens",
+      "erih-plus",
+      "jufo-2",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "oaj",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "type": "journal"
+    },
+    "version": "publishedVersion"
+   },
+   "publication_year": 2020,
+   "title": "Indian sarsaparilla, Hemidesmus indicus (L.) R. Br. ex Schult: tissue culture studies",
+   "type": "review"
   },
   {
    "authorships": [
@@ -8253,6 +8254,7 @@
       "ki-jl-1",
       "medline",
       "norway-1",
+      "oaj",
       "poland-100",
       "russia-white-list-1",
       "vabb-shw"
@@ -11359,6 +11361,7 @@
       "ki-jl-1",
       "medline",
       "norway-1",
+      "oaj",
       "poland-100",
       "russia-white-list-1",
       "vabb-shw"
