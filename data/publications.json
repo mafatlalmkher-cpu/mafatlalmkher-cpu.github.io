@@ -1,6 +1,6 @@
 {
  "_note": "Written by the nightly job from OpenAlex. Do not edit by hand. To add or hide a paper, edit overrides.json.",
- "generated": "2026-12-31",
+ "generated": "2027-01-02",
  "results": [
   {
    "authorships": [
@@ -177,7 +177,7 @@
      "raw_orcid": "https://orcid.org/0000-0002-5819-4106"
     }
    ],
-   "cited_by_count": 111,
+   "cited_by_count": 112,
    "doi": "https://doi.org/10.1002/smll.202401990",
    "primary_location": {
     "doi": "https://doi.org/10.1002/smll.202401990",
@@ -593,7 +593,7 @@
      "raw_orcid": null
     }
    ],
-   "cited_by_count": 116,
+   "cited_by_count": 119,
    "doi": "https://doi.org/10.1007/s00425-015-2452-8",
    "primary_location": {
     "doi": "https://doi.org/10.1007/s00425-015-2452-8",
@@ -3729,7 +3729,7 @@
      "raw_orcid": null
     }
    ],
-   "cited_by_count": 26,
+   "cited_by_count": 27,
    "doi": "https://doi.org/10.1007/s00468-018-1754-4",
    "primary_location": {
     "doi": "https://doi.org/10.1007/s00468-018-1754-4",
